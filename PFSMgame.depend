@@ -1,0 +1,38 @@
+# depslib dependency file v1.0
+1797177753 source:c:\year2\pfsmgame\main.cpp
+	"raylib-nuklear.h"
+	<vector>
+	<random>
+	<iostream>
+
+1794684064 c:\year2\pfsmgame\raylib-nuklear.h
+	"raylib.h"
+	"nuklear.h"
+	<stddef.h>
+	<math.h>
+	"nuklear.h"
+
+1794684070 c:\year2\pfsmgame\nuklear.h
+	<stdarg.h>
+	<sal.h>
+	<stdint.h>
+	<stdbool.h>
+	<stdlib.h>
+	<stdio.h>
+	<stdarg.h>
+	<assert.h>
+	<stdlib.h>
+	<assert.h>
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
